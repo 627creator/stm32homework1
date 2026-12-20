@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"degree\startup_stm32f103xb.o"
+"degree\main.o"
+"degree\stm32f1xx_it.o"
+"degree\stm32f1xx_hal_msp.o"
+"degree\stm32f1xx_hal_gpio_ex.o"
+"degree\stm32f1xx_hal_i2c.o"
+"degree\stm32f1xx_hal.o"
+"degree\stm32f1xx_hal_rcc.o"
+"degree\stm32f1xx_hal_rcc_ex.o"
+"degree\stm32f1xx_hal_gpio.o"
+"degree\stm32f1xx_hal_dma.o"
+"degree\stm32f1xx_hal_cortex.o"
+"degree\stm32f1xx_hal_pwr.o"
+"degree\stm32f1xx_hal_flash.o"
+"degree\stm32f1xx_hal_flash_ex.o"
+"degree\stm32f1xx_hal_exti.o"
+"degree\system_stm32f1xx.o"
+--strict --scatter "degree\degree.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "degree.map" -o degree\degree.axf
